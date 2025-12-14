@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "P01_StudentSystem": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
